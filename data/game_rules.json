@@ -1,0 +1,481 @@
+{
+ "schema": "hearth-watch-rules/1",
+ "quality_order": [
+  "臻品",
+  "完美",
+  "卓越",
+  "优质",
+  "普通"
+ ],
+ "gold_quality": "臻品",
+ "cards": {
+  "order": [
+   "幻彩的星结卡",
+   "无瑕的星结卡",
+   "鎏光的星结卡",
+   "卓然的星结卡",
+   "闪耀的星结卡",
+   "出众的星结卡",
+   "珍贵的星结卡",
+   "精美的星结卡",
+   "奇特的星结卡",
+   "普通的星结卡"
+  ],
+  "ordinary_pool": [
+   "普通的星结卡",
+   "奇特的星结卡",
+   "精美的星结卡"
+  ],
+  "color": {
+   "普通的星结卡": "白",
+   "奇特的星结卡": "绿",
+   "精美的星结卡": "蓝",
+   "珍贵的星结卡": "紫",
+   "出众的星结卡": "紫",
+   "闪耀的星结卡": "金",
+   "卓然的星结卡": "金",
+   "鎏光的星结卡": "金",
+   "无瑕的星结卡": "彩",
+   "幻彩的星结卡": "幻彩"
+  },
+  "ordinary_egg_keyword": "普通",
+  "affix_order": [
+   "星彩",
+   "闪光"
+  ],
+  "max_retries_per_egg": 2
+ },
+ "seeds": [
+  {
+   "seq": 1,
+   "name": "金麦种子",
+   "price": 0,
+   "minLevel": 1,
+   "daily": false,
+   "limit": 1,
+   "yieldQty": 1,
+   "cycle": "未配周期",
+   "note": "15 分钟"
+  },
+  {
+   "seq": 2,
+   "name": "金麦种子*10",
+   "price": 10,
+   "minLevel": 5,
+   "daily": true,
+   "limit": 1,
+   "yieldQty": 10,
+   "cycle": "每日",
+   "note": "15 分钟"
+  },
+  {
+   "seq": 3,
+   "name": "新月薯种子*10",
+   "price": 40,
+   "minLevel": 5,
+   "daily": true,
+   "limit": 1,
+   "yieldQty": 10,
+   "cycle": "每日",
+   "note": "60 分钟"
+  },
+  {
+   "seq": 4,
+   "name": "丰盈玉米种子*10",
+   "price": 20,
+   "minLevel": 10,
+   "daily": true,
+   "limit": 1,
+   "yieldQty": 10,
+   "cycle": "每日",
+   "note": "30 分钟"
+  },
+  {
+   "seq": 5,
+   "name": "脆心红萝种子*10",
+   "price": 30,
+   "minLevel": 10,
+   "daily": true,
+   "limit": 1,
+   "yieldQty": 10,
+   "cycle": "每日",
+   "note": "45 分钟"
+  },
+  {
+   "seq": 6,
+   "name": "糖心包菜种子*10",
+   "price": 60,
+   "minLevel": 15,
+   "daily": true,
+   "limit": 1,
+   "yieldQty": 10,
+   "cycle": "每日",
+   "note": "60 分钟"
+  },
+  {
+   "seq": 7,
+   "name": "红茄种子*10",
+   "price": 80,
+   "minLevel": 15,
+   "daily": true,
+   "limit": 1,
+   "yieldQty": 10,
+   "cycle": "每日",
+   "note": "120 分钟"
+  },
+  {
+   "seq": 8,
+   "name": "月麻种子*10",
+   "price": 20,
+   "minLevel": 20,
+   "daily": true,
+   "limit": 1,
+   "yieldQty": 10,
+   "cycle": "每日",
+   "note": "30 分钟"
+  },
+  {
+   "seq": 9,
+   "name": "狼椒种子*10",
+   "price": 60,
+   "minLevel": 20,
+   "daily": true,
+   "limit": 1,
+   "yieldQty": 10,
+   "cycle": "每日",
+   "note": "90 分钟"
+  },
+  {
+   "seq": 10,
+   "name": "水灵瓜种子*10",
+   "price": 160,
+   "minLevel": 20,
+   "daily": true,
+   "limit": 1,
+   "yieldQty": 10,
+   "cycle": "每日",
+   "note": "240 分钟"
+  },
+  {
+   "seq": 11,
+   "name": "派派种子*10",
+   "price": 60,
+   "minLevel": 25,
+   "daily": true,
+   "limit": 1,
+   "yieldQty": 10,
+   "cycle": "每日",
+   "note": "90 分钟"
+  },
+  {
+   "seq": 12,
+   "name": "金沙南瓜种子*10",
+   "price": 160,
+   "minLevel": 25,
+   "daily": true,
+   "limit": 1,
+   "yieldQty": 10,
+   "cycle": "每日",
+   "note": "240 分钟"
+  },
+  {
+   "seq": 13,
+   "name": "云棉种子*10",
+   "price": 40,
+   "minLevel": 30,
+   "daily": true,
+   "limit": 1,
+   "yieldQty": 10,
+   "cycle": "每日",
+   "note": "30 分钟"
+  },
+  {
+   "seq": 14,
+   "name": "星语果树种子",
+   "price": 5000,
+   "minLevel": 20,
+   "daily": false,
+   "limit": 1,
+   "yieldQty": 1,
+   "cycle": "未配周期",
+   "note": "良田 1x1 / 24h 后 12h 循环"
+  },
+  {
+   "seq": 15,
+   "name": "源脉果树种子",
+   "price": 5000,
+   "minLevel": 20,
+   "daily": false,
+   "limit": 1,
+   "yieldQty": 1,
+   "cycle": "未配周期",
+   "note": "良田 1x1 / 48h 后 24h 循环"
+  },
+  {
+   "seq": 16,
+   "name": "因子果树种子",
+   "price": 50000,
+   "minLevel": 25,
+   "daily": false,
+   "limit": 1,
+   "yieldQty": 1,
+   "cycle": "未配周期",
+   "note": "良田 2x2 / 48h 后 24h 循环"
+  },
+  {
+   "seq": 17,
+   "name": "星语果树种子",
+   "price": 50000,
+   "minLevel": 30,
+   "daily": false,
+   "limit": 1,
+   "yieldQty": 1,
+   "cycle": "未配周期",
+   "note": "同名高价条目，独立 SKU"
+  },
+  {
+   "seq": 18,
+   "name": "源脉果树种子",
+   "price": 50000,
+   "minLevel": 30,
+   "daily": false,
+   "limit": 1,
+   "yieldQty": 1,
+   "cycle": "未配周期",
+   "note": "同名高价条目，独立 SKU"
+  },
+  {
+   "seq": 19,
+   "name": "因子果树种子",
+   "price": 100000,
+   "minLevel": 45,
+   "daily": false,
+   "limit": 1,
+   "yieldQty": 1,
+   "cycle": "未配周期",
+   "note": "同名高价条目，独立 SKU"
+  }
+ ],
+ "shop": {
+  "today_only_tags": [
+   "今日下架",
+   "今日限定",
+   "仅限今日",
+   "最后一天",
+   "今日最后",
+   "明日下架",
+   "之后不再出售",
+   "不再出售",
+   "绝版",
+   "限时下架"
+  ],
+  "stockout_tags": [
+   "售罄",
+   "已售完",
+   "已达上限",
+   "已购满",
+   "已购买"
+  ],
+  "daily_tags": [
+   "每日",
+   "每日限购",
+   "每日刷新"
+  ],
+  "permanent_tags": [
+   "永久",
+   "常驻",
+   "不限购"
+  ],
+  "price_unit": "coins"
+ },
+ "paipai": {
+  "raw": "派派",
+  "flour": "派派粉",
+  "flour_products": [
+   "派派粉"
+  ],
+  "flour_dish_bases": [
+   "双色派派糖",
+   "派派酥"
+  ],
+  "gold_only": true,
+  "gold_quality": "臻品"
+ },
+ "table": {
+  "facility": "奇波餐桌",
+  "max_food_types": 1,
+  "common_ingredients": [
+   "丰盈玉米",
+   "云棉",
+   "奶",
+   "新月薯",
+   "月麻",
+   "水灵瓜",
+   "派派",
+   "狼椒",
+   "糖心包菜",
+   "红茄",
+   "肉",
+   "脆心红萝",
+   "蛋",
+   "金沙南瓜",
+   "金麦"
+  ],
+  "candidate_dishes": [
+   {
+    "name": "金麦面包",
+    "base": "金麦面包",
+    "ingredients": [
+     "金麦"
+    ],
+    "satiety": 36
+   },
+   {
+    "name": "隔夜金麦",
+    "base": "隔夜金麦",
+    "ingredients": [
+     "金麦"
+    ],
+    "satiety": 40
+   },
+   {
+    "name": "奶香薯泥",
+    "base": "奶香薯泥",
+    "ingredients": [
+     "新月薯",
+     "奶"
+    ],
+    "satiety": 44
+   },
+   {
+    "name": "玉米煎饼",
+    "base": "玉米煎饼",
+    "ingredients": [
+     "丰盈玉米",
+     "蛋"
+    ],
+    "satiety": 48
+   }
+  ],
+  "note": "satiety 为基线估计；若识别到游戏内“饱腹值”数值，以实测覆盖；仅选择 ingredients 全部属于 common_ingredients 的料理。"
+ },
+ "farmland": {
+  "land_types": [
+   "旱田",
+   "良田"
+  ],
+  "cap_rule": "达到上限后不自动增改；只执行玩家在“玩家需求”中明确给出的变更。",
+  "crop_minutes": {}
+ },
+ "totem": {
+  "facility_type": "图腾柱",
+  "auto_upgrade": false,
+  "rule": "玩家放完所有图腾后不自行升级，等待玩家需求。"
+ },
+ "decoration": {
+  "facility_type": "装饰",
+  "banned": true,
+  "rule": "所有装饰都不做：不制造、不购买、不摆放、不升级、不交付装饰订单。"
+ },
+ "pets": {
+  "locked_existing": true,
+  "auto_assign": false,
+  "auto_change": false,
+  "rule": "所有已放置的工作奇波不擅自改动；只执行玩家明确需求。"
+ },
+ "market": {
+  "boost_markers": [
+   "↑",
+   "↑↑",
+   "上涨",
+   "提升",
+   "涨价",
+   "高价",
+   "热销",
+   "收购价攀升"
+  ],
+  "sell_only_boosted": true,
+  "report_date_header": [
+   "财报",
+   "行情",
+   "今日行情",
+   "收购价",
+   "市场"
+  ]
+ },
+ "hatch": {
+  "max_slots": 3,
+  "priority": {
+   "requested": 1000,
+   "affixed_base": 200,
+   "special": 100,
+   "plain_ordinary": 10,
+   "star彩_bonus": 40,
+   "闪光_bonus": 30
+  }
+ },
+ "quality_dish_bases": [
+  "三花露",
+  "丰获恩典",
+  "南瓜杰克蛋糕",
+  "卷卷蛋饼",
+  "友爱团子",
+  "双色派派糖",
+  "圆滚滚南瓜包",
+  "夏露露风味烤串",
+  "大块头炭烤肉",
+  "奶香薯泥",
+  "小份波波饼",
+  "幸运甜糕",
+  "惊奇爆谷",
+  "新月炖肉",
+  "星临者素肉丸",
+  "暖洋洋炖菜",
+  "汁汁炖肉",
+  "派派酥",
+  "浓郁茄汁烩面",
+  "浮浮云朵糖",
+  "清爽沙拉",
+  "滋滋盐焗肉",
+  "火辣辣辣红果",
+  "狼牙月薯",
+  "玉米煎饼",
+  "珍珠薯泥",
+  "璐璐卡爱心药膳(改)",
+  "璐璐卡营养餐",
+  "甘味酱菜",
+  "禽肉卷饼",
+  "秋日田园派",
+  "红烩肉排",
+  "红茄汁",
+  "红茄烘蛋",
+  "红茄蜜",
+  "红萝排骨汤",
+  "茄红肉丸",
+  "蛋烧满味",
+  "蜂蜜松饼",
+  "蜜汁新月薯",
+  "谷仓满溢",
+  "跑得快",
+  "金红蜜语",
+  "金麦奶早餐",
+  "金麦腿扒千层",
+  "金麦面包",
+  "隔夜金麦",
+  "风拂麦田",
+  "飞燕舒芙蕾"
+ ],
+ "game_data_stats": {
+  "products": 444,
+  "collections": 41,
+  "seeds": 67,
+  "tech": 99,
+  "levels": 100,
+  "facilities": 66,
+  "orders": 553,
+  "pets": 215,
+  "market": 10,
+  "meta": 9
+ },
+ "data_note": "游戏基线来自本机公开资料快照（国服 1.0.0.30 / 资源 3217420 / 行情包 3403586）；规则参数以用户本轮要求为准。"
+}

@@ -1,0 +1,236 @@
+{
+ "settle_s": 1.2,
+ "back_tries": 4,
+ "live_tour": false,
+ "live_actions": false,
+ "modules": {
+  "home": {
+   "signature": [
+    "星临者的家园",
+    "家园等级"
+   ],
+   "steps": []
+  },
+  "shop": {
+   "signature": [
+    "栗栗花小铺",
+    "种子商店"
+   ],
+   "steps": [
+    {
+     "tap_text": [
+      "栗栗花小铺",
+      "栗栗花"
+     ]
+    },
+    {
+     "tap_text": [
+      "种子商店",
+      "种子"
+     ]
+    }
+   ]
+  },
+  "farm": {
+   "signature": [
+    "旱田",
+    "良田",
+    "耕地"
+   ],
+   "steps": [
+    {
+     "tap_text": [
+      "农田",
+      "旱田",
+      "良田",
+      "种植"
+     ]
+    }
+   ]
+  },
+  "mill": {
+   "signature": [
+    "磨坊",
+    "派派粉"
+   ],
+   "steps": [
+    {
+     "tap_text": [
+      "磨坊",
+      "加工"
+     ]
+    }
+   ]
+  },
+  "table": {
+   "signature": [
+    "奇波餐桌"
+   ],
+   "steps": [
+    {
+     "tap_text": [
+      "奇波餐桌",
+      "餐桌"
+     ]
+    }
+   ]
+  },
+  "hatch": {
+   "signature": [
+    "孵化桩"
+   ],
+   "steps": [
+    {
+     "tap_text": [
+      "孵化桩",
+      "孵化"
+     ]
+    }
+   ]
+  },
+  "totem": {
+   "signature": [
+    "图腾柱",
+    "图腾"
+   ],
+   "steps": [
+    {
+     "tap_text": [
+      "图腾柱",
+      "图腾"
+     ]
+    }
+   ]
+  },
+  "pets": {
+   "signature": [
+    "工作奇波",
+    "派驻"
+   ],
+   "steps": [
+    {
+     "tap_text": [
+      "工作奇波",
+      "派驻",
+      "岗位"
+     ]
+    }
+   ]
+  },
+  "market": {
+   "signature": [
+    "财报",
+    "今日行情"
+   ],
+   "steps": [
+    {
+     "tap_text": [
+      "财报",
+      "今日行情",
+      "交易站",
+      "出售"
+     ]
+    }
+   ]
+  }
+ },
+ "verbs": {
+  "buy_seed": {
+   "steps": [
+    {
+     "tap_target": "name"
+    },
+    {
+     "tap_text": [
+      "购买",
+      "购买×1"
+     ]
+    },
+    {
+     "tap_text": [
+      "确认",
+      "确定",
+      "购买"
+     ]
+    }
+   ]
+  },
+  "hatch_batch": {
+   "steps": [
+    {
+     "tap_text": [
+      "孵化槽",
+      "槽位"
+     ]
+    }
+   ]
+  },
+  "table_add": {
+   "steps": [
+    {
+     "tap_text": [
+      "添加",
+      "放入"
+     ]
+    }
+   ]
+  },
+  "cook_gold": {
+   "steps": [
+    {
+     "tap_text": [
+      "制作",
+      "烹饪"
+     ]
+    },
+    {
+     "tap_text": [
+      "臻品"
+     ]
+    },
+    {
+     "tap_text": [
+      "确认",
+      "制作"
+     ]
+    }
+   ]
+  },
+  "grind": {
+   "steps": [
+    {
+     "tap_text": [
+      "研磨",
+      "磨粉"
+     ]
+    },
+    {
+     "tap_text": [
+      "确认",
+      "确定"
+     ]
+    }
+   ]
+  },
+  "sell": {
+   "steps": [
+    {
+     "tap_target": "name"
+    },
+    {
+     "tap_text": [
+      "出售",
+      "出售1"
+     ]
+    },
+    {
+     "tap_text": [
+      "确认",
+      "确定"
+     ]
+    }
+   ]
+  }
+ },
+ "note": "实机巡航与实机动作默认关闭：先在游戏里手动浏览各界面确认文字锚点，或按同结构在 state/anchors.json 中写本机校准步骤，再在应用里开启。未命中锚点会安全跳过，不盲点。"
+}

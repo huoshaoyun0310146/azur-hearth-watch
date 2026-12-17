@@ -1,0 +1,2 @@
+# 运行期仅用 Python 标准库 + Tkinter；Pillow 用于把静帧放大 2 倍提升 Windows OCR 识别率（可选，缺失时自动退回 1 倍）。
+Pillow>=10.0
